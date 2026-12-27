@@ -11,5 +11,5 @@
   "theme_color": "#3182CE",
   "background_color": "#F7FAFC",
   "display": "standalone",
-  "start_url": "/"
+  "start_url": "./"
 }
